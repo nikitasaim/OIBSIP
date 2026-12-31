@@ -22,7 +22,7 @@ Python, pandas, matplotlib, seaborn, Jupyter, Jupyter Notebook
 
 ## Key findings
 - May 2023 had the highest monthly sales, at 53,150.
--Age × Category heatmap: Average transaction value peaks for 18–25 in Clothing (684) and stays elevated for 46–55 in Electronics (507), whereas 46–55 in  Beauty (325) is the lowest cell shown
+- Age × Category heatmap: Average transaction value peaks for 18–25 in Clothing (684) and stays elevated for 46–55 in Electronics (507), whereas 46–55 in  Beauty (325) is the lowest cell shown.
 ## How to run
 ```
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
