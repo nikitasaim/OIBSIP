@@ -34,4 +34,4 @@ Add images from your run to the `screenshots/` folder and reference them here:
 `![chart](screenshots/chart1.png)`
 
 ## Demo video
-https://lnkd.in/p/gzdgj4ph
+https://drive.google.com/file/d/1llSor3sAPsu8sFkVndi97FWPJPBYad3x/view?usp=drivesdk
