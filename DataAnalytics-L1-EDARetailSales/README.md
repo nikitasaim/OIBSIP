@@ -28,4 +28,4 @@ Add images from your run to the `screenshots/` folder and reference them here:
 `![chart](screenshots/chart1.png)`
 
 ## Demo video
-_(Paste your LinkedIn post link here.)_
+https://lnkd.in/p/gzdgj4ph
