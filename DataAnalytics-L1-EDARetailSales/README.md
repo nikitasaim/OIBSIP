@@ -3,7 +3,8 @@
 **Track:** Data Analytics · Oasis Infobyte SIP
 
 ## Objective
-_(1-2 sentences in your own words.)_
+To analyse retail sales data, identify trends in sales and
+customer behaviour, and recommend business actions.
 
 ## Dataset
 Kaggle: Retail Sales Dataset — file: `retail_sales_dataset.csv` (not uploaded due to size; download from the source above and place next to the notebook).
@@ -12,11 +13,16 @@ Kaggle: Retail Sales Dataset — file: `retail_sales_dataset.csv` (not uploaded 
 Python, pandas, matplotlib, seaborn, Jupyter, Jupyter Notebook
 
 ## What I did
-- _(Bullet your main steps: cleaning, analysis, models, charts.)_
+- Inspected the data types and missing values
+- Calculated descriptive statistics
+- Plotted monthly and quarterly sales trends
+- Analysed customer age, gender and product categories
+- Created a correlation heatmap
+- Wrote business recommendations
 
 ## Key findings
-- _(3 specific, quantified insights from your results.)_
-
+- May 2023 had the highest monthly sales, at 53,150.
+-Age × Category heatmap: Average transaction value peaks for 18–25 in Clothing (684) and stays elevated for 46–55 in Electronics (507), whereas 46–55 in  Beauty (325) is the lowest cell shown
 ## How to run
 ```
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
